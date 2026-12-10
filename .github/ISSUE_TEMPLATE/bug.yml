@@ -1,0 +1,29 @@
+name: Something doesn't work
+description: Tell us what went wrong.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Pool version
+      description: The release you installed, for example 0.1.0.
+  - type: dropdown
+    id: os
+    attributes:
+      label: System
+      options: [Windows, macOS, Linux]
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Which agent were you using?
+      multiple: true
+      options: [Claude Code, Codex, Antigravity, Cursor, Other]
