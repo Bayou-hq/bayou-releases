@@ -1,5 +1,5 @@
 name: I have an idea
-description: Suggest something that would make Pool better for you.
+description: Suggest something that would make Bayou better for you.
 labels: [idea]
 body:
   - type: textarea

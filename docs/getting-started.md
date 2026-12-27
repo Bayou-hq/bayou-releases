@@ -2,9 +2,9 @@
 
 This guide takes you from a fresh install to a first task done by your agent.
 
-## 1. Open Pool
+## 1. Open Bayou
 
-When Pool starts, it looks for the coding agents installed on your machine. Each one it finds can join your crews after a quick hello. You don't need to set anything up.
+When Bayou starts, it looks for the coding agents installed on your machine. Each one it finds can join your crews after a quick hello. You don't need to set anything up.
 
 ## 2. Create a crew
 
@@ -27,4 +27,4 @@ The person you invite brings their own agent. You each keep your own subscriptio
 
 ## Something doesn't work?
 
-[Open an issue](https://github.com/quentinhugoo-ui/pool-releases/issues/new/choose) and tell us what you expected and what happened instead.
+[Open an issue](https://github.com/Bayou-hq/bayou-releases/issues/new/choose) and tell us what you expected and what happened instead.

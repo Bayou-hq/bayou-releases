@@ -12,8 +12,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: Pool version
-      description: The release you installed, for example 0.1.0.
+      label: Bayou version
+      description: The release you installed, for example 0.2.10.
   - type: dropdown
     id: os
     attributes:
